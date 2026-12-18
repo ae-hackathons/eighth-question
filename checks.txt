@@ -1,0 +1,10 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Checking Game.lean
+'Hunt.perfectImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Strategy.lean
+Checking Exact.lean
+'Hunt.eightWork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hunt.exactFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hunt.oneMore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hunt.volumeNecessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+294912 cases passed. Worst depth 8
