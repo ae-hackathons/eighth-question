@@ -1,6 +1,6 @@
 name = "eighth_question"
 version = "0.1.0"
-defaultTargets = ["Exact"]
+defaultTargets = ["Exact", "Solver"]
 
 [[require]]
 name = "mathlib"
@@ -16,3 +16,6 @@ name = "Strategy"
 [[lean_lib]]
 name = "Exact"
 
+
+[[lean_lib]]
+name = "Solver"
