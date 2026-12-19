@@ -94,3 +94,24 @@ The app tests one concrete strategy. The formal lower bound rules out every seve
 
 https://github.com/ae-hackathons/eighth-question/blob/main/checks.txt
 
+## Formal proof in Lean 4
+
+[Slides 9–11](talk.pdf#page=9) explain the proof and show the Lean code for the main steps. The appendix speaker notes contain the full source. The [Lean project](lean-proof.zip) includes the source files, build instructions and verification log. The same ZIP is attached to the PDF.
+
+### 9. Every possible answer needs space
+
+Each singleton and the empty case need distinct outputs. Each can produce d + 1 answer strings, one for no lie and one per possible lie position. For 15 items and seven tests these cases fill all 128 strings.
+
+For each of the 16 starting cases the next answer determines whether the lie remains available. The volume bound counts all their strings.
+
+### 10. Why seven questions fail
+
+The first pool must contain eight items. If the second uses only i insiders, two yes replies would require 8 + 5i = 32. No integer works. All eight insiders would already need 48, so the second pool must add an outsider and omit an insider.
+
+Either item alone has spent its lie. Together they still have one lie for the five remaining tests. Winning requires six endings, while the singleton count reserves only two for them.
+
+### 11. Eight questions suffice
+
+Order the labels and reserve zero for the empty case. A test on a suffix asks whether the largest good label reaches a threshold. The strategy balances candidates with and without a remaining lie until a four-question strategy finishes the search.
+
+Put q = k + 7. For odd q at least seven and (q + 1)(n + 1) = 2^q, one more question is both necessary and sufficient. Taking k = 0 gives n = 15.

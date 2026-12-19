@@ -1,5 +1,9 @@
 # The eighth question
 
+**Formal proof in Lean 4**
+
+[Slides 9–11](talk.pdf#page=9) explain the proof and show the Lean code for the main steps. The appendix speaker notes contain the full source. The [Lean project](lean-proof.zip) includes the source files, build instructions and verification log. The same ZIP is attached to the PDF.
+
 [Run the demo](https://ae-hackathons.github.io/eighth-question/) · [Speaker notes](TALK.md) · [Slides](talk.pptx) · [Lean and test output](checks.txt)
 
 A test asks whether a chosen group contains any good item. You may choose each group after seeing previous answers. Up to one answer can be false. Find one good item or correctly certify that none exist. The number of good items is unknown.
